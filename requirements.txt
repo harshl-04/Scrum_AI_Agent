@@ -1,0 +1,53 @@
+# ===========================
+# Core AI Framework
+# ===========================
+langgraph
+langchain
+langchain-core
+langchain-ollama
+langchain_groq
+langchain_mcp_adapters
+
+# ===========================
+# Streamlit UI
+# ===========================
+streamlit
+
+# ===========================
+# PostgreSQL
+# ===========================
+psycopg[binary]
+langgraph-checkpoint-postgres
+
+# ===========================
+# Environment Variables
+# ===========================
+python-dotenv
+
+# ===========================
+# HTTP Requests
+# ===========================
+httpx
+requests
+
+# ===========================
+# Jira
+# ===========================
+jira
+
+# ===========================
+# Document Parsing
+# ===========================
+pymupdf
+python-docx
+
+# ===========================
+# Logging
+# ===========================
+loguru
+
+# ===========================
+# Utilities
+# ===========================
+orjson
+typing-extensions
